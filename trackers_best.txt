@@ -2,11 +2,14 @@ http://125.227.79.123/announce
 http://1337.abcvg.info/announce
 http://135.125.198.235/announce
 http://135.125.198.235:2710/announce
+http://190.22.59.205:1337/announce
 http://210.61.187.208/announce
 http://93.88.129.16/announce
 http://bluebird-hd.org/announce
 http://bt.beatrice-raws.org/announce
 http://bt.nnm-club.info:2710/announce
+http://bt02.nnm-club.cc:2710/announce
+http://bt02.nnm-club.info:2710/announce
 http://i.bandito.org/announce
 http://irrenhaus.dyndns.dk/announce
 http://kinorun.com/announce
@@ -16,7 +19,7 @@ http://nagios.tks.sumy.ua/announce
 http://open.demonii.si/announce
 http://opentracker.xyz/announce
 http://retracker.gorcomnet.ru/announce
-http://retracker.x2k.ru/announce
+http://retracker.joxnet.ru/announce
 http://siambit.com/announce
 http://siambit.org/announce
 http://t-backup.213891.xyz/announce
@@ -31,6 +34,7 @@ http://tracker.fansub.id/announce
 http://tracker.minglong.org:8080/announce
 http://tracker.okade.pro:1337/announce
 http://tracker.openzim.org/announce
+http://tracker.pcfreetime.com:6969/announce
 http://tracker.privateseedbox.xyz:2710/announce
 http://tracker.publictorrent.net/announce
 http://tracker.torrentino.com/announce
@@ -75,6 +79,7 @@ https://tracker.qingwapt.org/announce
 https://tracker.renfei.net/announce
 https://tracker.zhuqiy.com/announce
 https://tracker.zhuqiy.top/announce
+https://tycho.sytes.net/announce
 udp://0205.uptm.ch:6969/announce
 udp://101.99.91.160:6969/announce
 udp://101.99.94.187:6969/announce
@@ -409,6 +414,7 @@ udp://190.146.242.81:6969/announce
 udp://190.22.34.84:1337/announce
 udp://190.22.49.98:1337/announce
 udp://190.22.55.78:1337/announce
+udp://190.22.59.205:1337/announce
 udp://191.101.229.236:1337/announce
 udp://191.23.121.129:6969/announce
 udp://191.23.62.111:6969/announce
