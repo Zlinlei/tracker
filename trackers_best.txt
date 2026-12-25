@@ -3,7 +3,7 @@ http://1337.abcvg.info/announce
 http://135.125.198.235/announce
 http://135.125.198.235:2710/announce
 http://190.22.63.167:1337/announce
-http://93.88.129.16/announce
+http://34.66.57.33:1337/announce
 http://bluebird-hd.org/announce
 http://bt.beatrice-raws.org/announce
 http://bt.nnm-club.info:2710/announce
@@ -17,17 +17,21 @@ http://nagios.tks.sumy.ua/announce
 http://open.demonii.si/announce
 http://opentracker.xyz/announce
 http://retracker.gorcomnet.ru/announce
+http://retracker.joxnet.ru/announce
 http://retracker.x2k.ru/announce
 http://siambit.org/announce
 http://t-backup.213891.xyz/announce
 http://t.nyaatracker.com/announce
+http://torrent.hificode.in:6969/announce
 http://torrent.mp3quran.net/announce
 http://torrent.ubuntu.com:6969/announce
 http://tracker-udp.anirena.com/announce
 http://tracker-zhuqiy.dgj055.icu/announce
 http://tracker.bittorrent.am/announce
+http://tracker.bt-hash.com/announce
 http://tracker.cubonegro.org/announce
 http://tracker.fansub.id/announce
+http://tracker.ipv6tracker.org/announce
 http://tracker.minglong.org:8080/announce
 http://tracker.okade.pro:1337/announce
 http://tracker.openzim.org/announce
@@ -75,6 +79,7 @@ https://tracker.zhuqiy.com/announce
 https://tracker.zhuqiy.top/announce
 https://wolf.parrot.run/announce
 udp://0205.uptm.ch:6969/announce
+udp://100.53.183.248:810/announce
 udp://101.99.91.160:6969/announce
 udp://101.99.94.187:6969/announce
 udp://103.122.21.50:6969/announce
@@ -287,6 +292,7 @@ udp://185.189.13.39:6969/announce
 udp://185.216.179.62:25/announce
 udp://185.230.4.150:1337/announce
 udp://185.243.218.213:80/announce
+udp://185.249.198.175:1337/announce
 udp://185.44.82.25:1337/announce
 udp://185.83.215.123:6969/announce
 udp://185.86.149.205:1337/announce
@@ -398,6 +404,7 @@ udp://193.233.161.213:6969/announce
 udp://193.42.111.57:9337/announce
 udp://193.53.126.6:6961/announce
 udp://194.106.216.222:80/announce
+udp://194.110.247.18:6969/announce
 udp://194.169.160.46:1212/announce
 udp://194.195.86.132:6969/announce
 udp://194.247.183.66:6969/announce
@@ -528,8 +535,12 @@ udp://27.151.84.116:2710/announce
 udp://27.151.84.116:6969/announce
 udp://27.151.84.136:2710/announce
 udp://27.151.84.136:6969/announce
+udp://27.151.84.148:2710/announce
+udp://27.151.84.148:6969/announce
 udp://27.151.84.240:2710/announce
 udp://27.151.84.240:6969/announce
+udp://27.151.84.97:2710/announce
+udp://27.151.84.97:6969/announce
 udp://27.155.140.98:2710/announce
 udp://27.155.140.98:6969/announce
 udp://27.155.141.232:2710/announce
@@ -557,6 +568,7 @@ udp://37.19.5.155:2710/announce
 udp://37.235.176.37:2710/announce
 udp://37.27.4.53:6969/announce
 udp://37.59.48.81:6969/announce
+udp://37.60.249.217:6969/announce
 udp://38.175.99.50:6969/announce
 udp://38.180.157.12:2715/announce
 udp://43.154.112.29:17272/announce
@@ -664,7 +676,6 @@ udp://79.117.133.1:1234/announce
 udp://79.117.28.48:1234/announce
 udp://79.117.5.107:1234/announce
 udp://79.117.63.250:1234/announce
-udp://81.230.84.201:6969/announce
 udp://82.192.67.238:6969/announce
 udp://82.65.115.10:6969/announce
 udp://82.67.44.197:9999/announce
@@ -805,6 +816,8 @@ udp://bt-tracker.de:6969/announce
 udp://bt.bontal.net:443/announce
 udp://bt.bontal.net:6969/announce
 udp://bt.ktrackers.com:6666/announce
+udp://bt.rer.lol:2710/announce
+udp://bt.rer.lol:6969/announce
 udp://bt.sc-ol.com:2710/announce
 udp://bt1.archive.org:6969/announce
 udp://bt1.xxxxbt.cc:6969/announce
@@ -864,8 +877,10 @@ udp://incine.ru:6969/announce
 udp://inferno.demonoid.is:3391/announce
 udp://inferno.demonoid.pw:3418/announce
 udp://ip119.ip-146-59-102.eu:6969/announce
+udp://ipv4.rer.lol:2710/announce
 udp://ipv4announce.sktorrent.eu:6969/announce
 udp://ipv6.babico.name.tr:8000/announce
+udp://ipv6.rer.lol:6969/announce
 udp://isk.richardsw.club:6969/announce
 udp://ismaarino.com:1234/announce
 udp://jeremylee.sh:6969/announce
@@ -906,6 +921,7 @@ udp://obey.torrentonline.cc:42069/announce
 udp://odd-hd.fr:6969/announce
 udp://open.8a.is:6969/announce
 udp://open.demonii.com:1337/announce
+udp://open.demonii.si:80/announce
 udp://open.free-tracker.ga:6969/announce
 udp://open.ftorrent.com:443/announce
 udp://open.stealth.si:80/announce
@@ -915,7 +931,6 @@ udp://open.u-p.pw:6969/announce
 udp://open.xxtor.com:3074/announce
 udp://opentor.org:2710/announce
 udp://opentracker.lain.moscow:6969/announce
-udp://opentracker.xyz:443/announce
 udp://opentracker2.lain.moscow:6969/announce
 udp://opentrackr.org:1337/announce
 udp://oscar.reyesleon.xyz:6969/announce
@@ -956,7 +971,6 @@ udp://stairs.lat:6969/announce
 udp://static.46.73.46.78.clients.your-server.de:8000/announce
 udp://su-data.com:6969/announce
 udp://sx.xxtor.com:6969/announce
-udp://t.nyaatracker.com:80/announce
 udp://t.overflow.biz:6969/announce
 udp://t.zerg.pw:1337/announce
 udp://t.zerg.pw:6969/announce
@@ -1048,6 +1062,7 @@ udp://tracker.ilibr.org:80/announce
 udp://tracker.internetwarriors.net:1337/announce
 udp://tracker.iperson.xyz:6969/announce
 udp://tracker.ixuexi.click:6969/announce
+udp://tracker.kagami.blog:810/announce
 udp://tracker.kali.org:6969/announce
 udp://tracker.kuroy.me:5944/announce
 udp://tracker.lyretain.site:2710/announce
@@ -1059,6 +1074,7 @@ udp://tracker.monitorit4.me:6969/announce
 udp://tracker.moxing.party:6969/announce
 udp://tracker.msm8916.com:6969/announce
 udp://tracker.netmap.top:6969/announce
+udp://tracker.nexusstream.eu:6969/announce
 udp://tracker.novaopcj.eu.org:6969/announce
 udp://tracker.nyaa.net:6969/announce
 udp://tracker.nyaa.uk:6969/announce
@@ -1066,8 +1082,6 @@ udp://tracker.nyaa.vc:6969/announce
 udp://tracker.okade.pro:1337/announce
 udp://tracker.ololosh.space:6969/announce
 udp://tracker.open-internet.nl:6969/announce
-udp://tracker.openbittorrent.com:6969/announce
-udp://tracker.openbittorrent.com:80/announce
 udp://tracker.openbtba.com:6969/announce
 udp://tracker.openface.co:6969/announce
 udp://tracker.opentorrent.top:6969/announce
@@ -1096,6 +1110,8 @@ udp://tracker.t-rb.org:6969/announce
 udp://tracker.teambelgium.net:6969/announce
 udp://tracker.theoks.net:6969/announce
 udp://tracker.therarbg.com:6969/announce
+udp://tracker.therarbg.to:1337/announce
+udp://tracker.therarbg.to:6969/announce
 udp://tracker.tnl.one:8000/announce
 udp://tracker.torrent.eu.org:451/announce
 udp://tracker.torrentbay.to:6969/announce
@@ -1131,6 +1147,7 @@ udp://trackthis.cyber.pz.it:1337/announce
 udp://trl-zhuqiy.dgj055.icu:6969/announce
 udp://ts.populargamers.co.za:6969/announce
 udp://tsundere.pw:6969/announce
+udp://ttk2.nbaonlineservice.com:6969/announce
 udp://ttr.croco.net:6969/announce
 udp://udp-tracker.shittyurl.org:6969/announce
 udp://udp1.torrust-tracker-demo.com:6969/announce
@@ -1141,8 +1158,6 @@ udp://wepzone.net:6969/announce
 udp://whybother.torrentonline.cc:42069/announce
 udp://www.eddie4.nl:6969/announce
 udp://www.loushao.net:8080/announce
-udp://www.nartlof.com.br:6969/announce
-udp://www.nartlof.com:6969/announce
 udp://www.peckservers.com:9000/announce
 udp://www.torrent.eu.org:451/announce
 udp://www.tvnihon.com:6969/announce
