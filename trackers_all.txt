@@ -1203,6 +1203,7 @@ http://tracker-udp.gbitt.info/announce
 http://tracker-zhuqiy.dgj055.icu/announce
 http://tracker.1048576.cn:17272/announce
 http://tracker.23794.top:6969/announce
+http://tracker.2550505.my/announce
 http://tracker.acgnx.se/announce
 http://tracker.aibt.xyz:900/announce
 http://tracker.alaskantf.com:6969/announce
@@ -1978,6 +1979,7 @@ udp://135.125.198.235:1984/announce
 udp://135.125.202.143:6969/announce
 udp://135.125.236.64:6969/announce
 udp://135.126.26.82:6969/announce
+udp://137.131.42.163:6969/announce
 udp://138.124.183.78:6969/announce
 udp://138.186.10.167:1337/announce
 udp://138.199.241.244:6969/announce
@@ -3192,6 +3194,7 @@ udp://tracker.1048576.cn:17272/announce
 udp://tracker.1337x.org:80/announce
 udp://tracker.1h.is:1337/announce
 udp://tracker.23794.top:6969/announce
+udp://tracker.2550505.my:6969/announce
 udp://tracker.4.babico.name.tr:3131/announce
 udp://tracker.6.babico.name.tr:6969/announce
 udp://tracker.acgnx.se/announce
