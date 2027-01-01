@@ -969,6 +969,7 @@ http://fe.dealclub.de:6969/announce
 http://finbytes.org/announce
 http://fleira.no:6969/announce
 http://fosstorrents.com:6969/announce
+http://freepbx-saltocasa.ddns.net:19000/announce
 http://freetracker.i2p:7331/announce
 http://frp.v2fy.com00/announce
 http://frp.v2fy.com:8000/announce
@@ -2441,6 +2442,7 @@ udp://23.134.90.6:1337/announce
 udp://23.134.90.9:1337/announce
 udp://23.137.251.45:6969/announce
 udp://23.140.248.9:1337/announce
+udp://23.150.68.221:6969/announce
 udp://23.153.248.128:6969/announce
 udp://23.153.248.2:6969/announce
 udp://23.153.248.83:6969/announce
@@ -3488,6 +3490,7 @@ udp://unknownsite.de:6969/announce
 udp://uploads.gamecoast.net:6969/announce
 udp://us-tracker.publictracker.xyz:6969/announce
 udp://utracker.ghostchu-services.top:6969/announce
+udp://utracker.pbh-btn.com:6969/announce
 udp://v1046920.hosted-by-vdsina.ru:6969/announce
 udp://v2.iperson.xyz:6969/announce
 udp://v6-tracker.0g.cx:6969/announce
